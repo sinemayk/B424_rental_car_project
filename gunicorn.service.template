@@ -2,6 +2,7 @@
 Description=Gunicorn instance for ${APP_NAME}
 After=network.target mysql.service
 
+
 [Service]
 User=${APP_USER}
 Group=${APP_GROUP}
