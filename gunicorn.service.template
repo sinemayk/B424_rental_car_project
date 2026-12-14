@@ -1,6 +1,6 @@
 [Unit]
 Description=Gunicorn instance for ${APP_NAME}
-After=network.target mysql.service
+After=network.target
 
 
 [Service]
